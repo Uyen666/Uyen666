@@ -25,7 +25,7 @@
 - **Native Systems & Media Utilities**：以 **Rust** 打造極致輕量、零依賴負擔的跨平台桌面與 CLI 工具（`egui`、`Tauri v2`、`FFmpeg` 串流重封裝）。
 - **Android & Wear OS Engineering**：以 **Kotlin + Jetpack Compose** 開發掌機與智慧手錶自訂啟動器、硬體感測控制與 WebSocket 低延遲跨裝置連動系統。
 - **3D Graphics & Game Engineering**：從底層打造 **Rust + Bevy (`wgpu` / WGSL)** 體素引擎（AO 梯度貪婪網格、Swept AABB 連續碰撞、流體物理）與 **Godot 4 (C#)** 多人連線框架。
-- **Biomedical AI & Biomechanics** *(Private Lab / Clinical R&D)*：整合 **Google MediaPipe 3D 骨架追蹤**、**Polar BLE HRV / Radix-2 FFT 生醫訊號處理** 與臨床起立行走測試（TUG）驗證管線。
+
 
 ---
 
